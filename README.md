@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
@@ -48,3 +49,7 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+=======
+# Task-Manager
+A cross-platform Task Manager app built with React Native and Expo. Features include adding, editing, deleting, and completing tasks with a clean responsive UI. Developed to demonstrate mobile app development concepts like state management, event handling, reusable components, and Expo-based deployment.
+>>>>>>> ae991acbd00b30df88587f76d054b2133cda0095
